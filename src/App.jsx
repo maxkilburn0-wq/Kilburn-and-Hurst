@@ -163,8 +163,12 @@ export default function App() {
         {/* Nav */}
         <nav style={{ padding: "20px", display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid #111" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "8px", cursor: "pointer" }} onClick={() => setPage("home")}>
-            <svg width="28" height="24" viewBox="0 0 34 28" aria-hidden="true"><path fill="#d4af37" fillRule="evenodd" d="M1 4h4v8l7-8h5L9 13l8 11h-5l-6-8-1 1v7H1zM18 4h5a10 10 0 0 1 0 20h-5zM22 8v12h1a6 6 0 0 0 0-12z" /></svg>
-            <span style={{ fontWeight: 600, fontSize: "14px" }}>Kilburn Digital</span>
+            <svg width="28" height="24" viewBox="0 0 32 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="0" y="22" fontFamily="Playfair Display, Georgia, serif" fontSize="26" fontWeight="600" fill="#d4af37">K</text>
+              <line x1="16" y1="2" x2="16" y2="26" stroke="#d4af37" strokeWidth="1"/>
+              <text x="17" y="22" fontFamily="Playfair Display, Georgia, serif" fontSize="22" fontWeight="600" fill="#d4af37">H</text>
+            </svg>
+            <span style={{ fontWeight: 600, fontSize: "14px" }}>Kilburn & Hurst</span>
           </div>
           <button onClick={() => setPage("home")} style={{ background: "none", border: "1px solid #222", color: "#888", padding: "8px 16px", borderRadius: "50px", fontSize: "12px", cursor: "pointer", fontFamily: "'DM Sans', sans-serif" }}>
             ← Back
@@ -174,7 +178,11 @@ export default function App() {
         {/* Hero */}
         <div style={{ padding: "80px 20px 60px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "50%", left: "50%", transform: "translate(-50%,-50%)", width: "70vw", opacity: 0.03, pointerEvents: "none", userSelect: "none", zIndex: 0 }}>
-          <svg viewBox="0 0 34 28" aria-hidden="true" style={{width:"100%",height:"auto"}}><path fill="#fff" fillRule="evenodd" d="M1 4h4v8l7-8h5L9 13l8 11h-5l-6-8-1 1v7H1zM18 4h5a10 10 0 0 1 0 20h-5zM22 8v12h1a6 6 0 0 0 0-12z" /></svg>
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ width: "100%", height: "auto" }}>
+            <text x="10" y="130" fontFamily="Playfair Display, Georgia, serif" fontSize="140" fontWeight="700" fill="#fff">K</text>
+            <line x1="105" y1="10" x2="105" y2="150" stroke="#fff" strokeWidth="4"/>
+            <text x="108" y="120" fontFamily="Playfair Display, Georgia, serif" fontSize="110" fontWeight="700" fill="#fff">H</text>
+          </svg>
         </div>
 
           <div style={{ position: "relative", maxWidth: "600px" }}>
@@ -187,7 +195,7 @@ export default function App() {
               <em style={{ fontStyle: "italic", color: "#d4af37" }}>the S&P 500?</em>
             </h1>
             <p style={{ fontSize: "15px", color: "#555", lineHeight: 1.8, fontWeight: 300, maxWidth: "420px", marginBottom: "32px" }}>
-              Kilburn Digital is building an exclusive financial advisory arm. Private market insights, equity research, and portfolio strategy — the kind of edge previously reserved for institutional investors.
+              Kilburn & Hurst is building an exclusive financial advisory arm. Private market insights, equity research, and portfolio strategy — the kind of edge previously reserved for institutional investors.
             </p>
             <button onClick={() => { setPage("home"); setTimeout(() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" }), 100); }} style={{
               background: "#d4af37", border: "none", color: "#000",
@@ -249,7 +257,7 @@ export default function App() {
         </div>
 
         <footer style={{ borderTop: "1px solid #111", padding: "24px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "12px" }}>
-          <span style={{ fontSize: "11px", color: "#333" }}>© 2026 Kilburn Digital</span>
+          <span style={{ fontSize: "11px", color: "#333" }}>© 2026 Kilburn & Hurst</span>
           <span style={{ fontSize: "10px", color: "#222" }}>For informational purposes only. Not financial advice.</span>
         </footer>
       </div>
@@ -296,8 +304,12 @@ export default function App() {
         transition: "all 0.3s",
       }}>
         <div style={{ display: "flex", alignItems: "center", gap: "10px", flexShrink: 0 }}>
-          <svg width="32" height="28" viewBox="0 0 34 28" aria-hidden="true"><path fill="#111" fillRule="evenodd" d="M1 4h4v8l7-8h5L9 13l8 11h-5l-6-8-1 1v7H1zM18 4h5a10 10 0 0 1 0 20h-5zM22 8v12h1a6 6 0 0 0 0-12z" /></svg>
-          <span style={{ fontWeight: 600, fontSize: "14px", whiteSpace: "nowrap", fontFamily: "'DM Sans', sans-serif", letterSpacing: "1px" }}>Kilburn Digital</span>
+          <svg width="32" height="28" viewBox="0 0 32 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="22" fontFamily="Playfair Display, Georgia, serif" fontSize="26" fontWeight="600" fill="#111">K</text>
+            <line x1="16" y1="2" x2="16" y2="26" stroke="#111" strokeWidth="1"/>
+            <text x="17" y="22" fontFamily="Playfair Display, Georgia, serif" fontSize="22" fontWeight="600" fill="#111">H</text>
+          </svg>
+          <span style={{ fontWeight: 600, fontSize: "14px", whiteSpace: "nowrap", fontFamily: "'DM Sans', sans-serif", letterSpacing: "1px" }}>Kilburn & Hurst</span>
         </div>
         <div style={{ display: "flex", gap: "4px", alignItems: "center" }}>
           {["Services", "Pricing", "Contact"].map(l => (
@@ -334,7 +346,11 @@ export default function App() {
           opacity: 0.04, zIndex: 0,
           width: "70vw",
         }}>
-          <svg viewBox="0 0 34 28" aria-hidden="true" style={{width:"100%",height:"auto"}}><path fill="#111" fillRule="evenodd" d="M1 4h4v8l7-8h5L9 13l8 11h-5l-6-8-1 1v7H1zM18 4h5a10 10 0 0 1 0 20h-5zM22 8v12h1a6 6 0 0 0 0-12z" /></svg>
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ width: "100%", height: "auto" }}>
+            <text x="10" y="130" fontFamily="Playfair Display, Georgia, serif" fontSize="140" fontWeight="700" fill="#111">K</text>
+            <line x1="105" y1="10" x2="105" y2="150" stroke="#111" strokeWidth="4"/>
+            <text x="108" y="120" fontFamily="Playfair Display, Georgia, serif" fontSize="110" fontWeight="700" fill="#111">H</text>
+          </svg>
         </div>
 
         {/* Floating badge */}
@@ -692,10 +708,14 @@ export default function App() {
       <footer style={{ background: "#111", padding: "32px 20px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "16px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <svg width="28" height="24" viewBox="0 0 34 28" aria-hidden="true"><path fill="#f8f7f4" fillRule="evenodd" d="M1 4h4v8l7-8h5L9 13l8 11h-5l-6-8-1 1v7H1zM18 4h5a10 10 0 0 1 0 20h-5zM22 8v12h1a6 6 0 0 0 0-12z" /></svg>
-            <span style={{ fontWeight: 600, fontSize: "13px", color: "#f8f7f4", fontFamily: "'DM Sans', sans-serif", letterSpacing: "1px" }}>Kilburn Digital</span>
+            <svg width="28" height="24" viewBox="0 0 32 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="0" y="22" fontFamily="Playfair Display, Georgia, serif" fontSize="26" fontWeight="600" fill="#f8f7f4">K</text>
+              <line x1="16" y1="2" x2="16" y2="26" stroke="#f8f7f4" strokeWidth="1"/>
+              <text x="17" y="22" fontFamily="Playfair Display, Georgia, serif" fontSize="22" fontWeight="600" fill="#f8f7f4">H</text>
+            </svg>
+            <span style={{ fontWeight: 600, fontSize: "13px", color: "#f8f7f4", fontFamily: "'DM Sans', sans-serif", letterSpacing: "1px" }}>Kilburn & Hurst</span>
           </div>
-          <div style={{ fontSize: "11px", color: "#aaa" }}>© 2026 Kilburn Digital. All rights reserved.</div>
+          <div style={{ fontSize: "11px", color: "#aaa" }}>© 2026 Kilburn & Hurst. All rights reserved.</div>
           <a href="mailto:kilburnhurst@outlook.com" style={{color:"#f8f7f4",fontSize:"13px"}}>Email Max</a>
         </div>
       </footer>
